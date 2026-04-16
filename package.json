@@ -1,0 +1,11 @@
+{
+  "name": "project012(nodemon_form_scratch)",
+  "version": "1.0.0",
+  "description": "",
+  "main": "nodemon.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "Utplaksh Mishra",
+  "license": "ISC",
+  "type": "module"
+}
