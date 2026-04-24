@@ -2,9 +2,11 @@ import fs from "fs/promises";
 
 const rootWatching = async (dirPath) => {
   try {
-    const content = await fs.watch(dirPath, { recursive: true });
+    const content = fs.watch(dirPath, { recursive: true });
     for await (const event of content) {
-      console.log(event);
+      if (event.eventType == "change") {
+        console.log(event);
+      }
     }
   } catch (err) {
     console.error(err);
