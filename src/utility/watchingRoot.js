@@ -1,11 +1,12 @@
 import fs from "fs/promises";
 
+import filterFile from "./includedFile.js";
 const rootWatching = async (dirPath) => {
   try {
     const content = fs.watch(dirPath, { recursive: true });
     for await (const event of content) {
       if (event.eventType == "change") {
-        console.log(event);
+        filterFile(event.filename, watching_ext);
       }
     }
   } catch (err) {
