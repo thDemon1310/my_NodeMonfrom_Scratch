@@ -2,10 +2,10 @@
   "name": "project012(nodemon_form_scratch)",
   "version": "1.0.0",
   "description": "",
-  "main": "nodemon.js",
+  "main": "src/nodemon.js",
   "scripts": {
-    "dev": "node --watch nodemon.js",
-    "start": "node nodemon.js"
+    "dev": "node --watch src/nodemon.js",
+    "start": "node src/nodemon.js"
   },
   "keywords": [],
   "author": "Utplaksh Mishra",
