@@ -11,6 +11,15 @@ const childServer = (cmd, arg = []) => {
   });
 };
 
-const restartChildServer = () => {};
+const restartChildServer = (cmd, arg = []) => {
+  if (child) {
+    child.removeAllListeners();
+    child.kill("SIGTERM");
+    log(`Restarting the process: ${arg}`);
+    childServer(cmd, arg);
+  } else {
+    childServer(cmd, arg);
+  }
+};
 
 export { childServer, restartChildServer };
