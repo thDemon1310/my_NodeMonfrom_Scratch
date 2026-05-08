@@ -13,7 +13,6 @@ const rootWatching = async (dirPath) => {
     const content = fs.watch(dirPath, { recursive: true });
     for await (const event of content) {
       if (event.eventType == "change") {
-        console.log(event);
         triggeringFuncAfterDelay(event);
       }
     }
