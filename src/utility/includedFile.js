@@ -1,9 +1,10 @@
 import path from "path";
-const filterFile = async (filePath, ext_arr) => {
+import { watching_ext } from "../nodemon.js";
+const filterFile = async (filePath) => {
   const fileExt = path.extname(filePath);
-  ext_arr.forEach((element) => {
-    if (element == fileExt) {
-      console.log(`Change dected Restarting`);
+  watching_ext.forEach((ext) => {
+    if (ext == fileExt) {
+      console.log(`Restaret the process`);
     }
   });
 };

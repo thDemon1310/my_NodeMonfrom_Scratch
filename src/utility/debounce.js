@@ -3,7 +3,7 @@ const debounce = (cb, delay = 500) => {
   return (...args) => {
     if (timer) clearTimeout(timer);
     timer = setTimeout(() => {
-      cb(args);
+      cb(...args);
     }, delay);
   };
 };
