@@ -4,7 +4,7 @@ const filterFile = async (filePath) => {
   const fileExt = path.extname(filePath);
   watching_ext.forEach((ext) => {
     if (ext == fileExt) {
-      console.log(`Restaret the process`);
+      // child process logic
     }
   });
 };
