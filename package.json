@@ -5,7 +5,8 @@
   "main": "src/nodemon.js",
   "scripts": {
     "dev": "node --watch src/nodemon.js",
-    "start": "node src/nodemon.js"
+    "start": "node src/nodemon.js",
+    "build": "node ./esbuild.config.js"
   },
   "keywords": [],
   "author": "Utplaksh Mishra",
